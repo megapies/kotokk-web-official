@@ -1,4 +1,4 @@
-import Link from "next/link";
+// import Link from "next/link";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { ShoppingCart, Youtube } from "lucide-react";
@@ -11,13 +11,13 @@ export default function HeroSection() {
           <div>
             Twosome Battle
           </div>
-          <div className="flex flex-row items-center justify-left gap-4">
+          {/* <div className="flex flex-row items-center justify-left gap-4">
             <Link href="/">Home</Link>
             <Link href="/">About</Link>
             <Link href="/">Contact</Link>
             <Link href="/">Contact</Link>
             <Link href="/">Contact</Link>
-          </div>
+          </div> */}
         </div>
       </nav>
       <Image
